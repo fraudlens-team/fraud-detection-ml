@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/
+creditcard.csv
+*.joblib
+DAY2_USED.lock
+__pycache__/
+.ipynb_checkpoints/
+!reports/*.csv
+!reports/*.png
