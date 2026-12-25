@@ -238,3 +238,8 @@ kaggle.json
 *.pkl
 *.joblib
 !models/best_model.joblib
+
+# Team rules (from main)
+DAY2_USED.lock
+!reports/*.csv
+!reports/*.png
