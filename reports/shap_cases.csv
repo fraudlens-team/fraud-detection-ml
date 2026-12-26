@@ -1,0 +1,5 @@
+case,row_id,Amount,fraud_probability,risk_level,true_class
+TN_legitimate,267082,8.94,0.0,Low,0
+TP_detected_fraud,147548,1.18,1.0,High,1
+FN_missed_fraud,176049,2125.87,0.0005,Low,1
+FP_false_alarm,149864,1.0,1.0,High,0
