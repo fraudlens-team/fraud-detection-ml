@@ -50,7 +50,7 @@ def read_csv(name):
 
 def show_csv(name, note="(file not found in reports/, this result is pending)"):
     df = read_csv(name)
-    return df if df is not None else pd.DataFrame({"info": [note]})
+    return df.round(4) if df is not None else pd.DataFrame({"info": [note]})
 
 
 def img(name):
