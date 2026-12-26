@@ -1,0 +1,4 @@
+method,alerts,frauds_caught,false_alerts,precision,recall,financial_cost,PR_AUC,ROC_AUC
+No detection,0,0,0,,0.0,26888.86,,
+Supervised XGBoost (threshold 0.51),306,165,141,0.5392,0.782,10476.95,0.5594,0.9809
+Isolation Forest (top 306 scores),306,45,261,0.1471,0.2133,25763.44,0.114,0.9568

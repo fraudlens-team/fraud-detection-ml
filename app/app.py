@@ -165,7 +165,7 @@ with gr.Blocks(title="FraudLens") as demo:
             with gr.Row():
                 gr.Image(img("cost_vs_threshold.png"), label="Cost vs threshold (validation)")
                 gr.Image(img("curves_day1B.png"), label="Curves (validation block)")
-            gr.Dataframe(show_csv("sensitivity_c.csv"), label="Sensitivity to the false-alert cost", interactive=False)
+            gr.Dataframe(show_csv("sensitivity_c.csv"), label="Sensitivity to the false-alert cost (validation data, not day-2 values)", interactive=False)
         with gr.Tab("Unsupervised"):
             gr.Markdown("Labels used **only for evaluation**. Clusters are never called 'fraud' by themselves.")
             gr.Dataframe(show_csv("unsupervised_results.csv"), label="Anomaly detectors (day 2)", interactive=False)
